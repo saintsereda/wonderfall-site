@@ -24,6 +24,7 @@
 
 ## Guides
 - [Mac desktop guides](https://getwonderfall.com/blog/)
+- [Valentine’s Day on Your Mac: Falling Hearts and Heart Lights Over Your Own Background](https://getwonderfall.com/blog/valentines-mac-desktop/): Give your Mac or MacBook a Valentine’s background that moves: pink heart lights along the menu bar and your own hearts falling over your wallpaper.
 - [Wonderfall 1.6.3: Cursor Effects, a Snowman in a Sweater and Mittens, and Snow That Melts](https://getwonderfall.com/blog/wonderfall-1-6-3-cursor-effects/): Wonderfall 1.6.3 adds cursor effects to your Mac, from a snow trail to hearts, dresses your snowman in a sweater and mittens, and lets settled snow melt.
 - [Mouse Trails on Mac: How to Get a Cursor Trail on macOS (Snow, Sparkles or Confetti)](https://getwonderfall.com/blog/mouse-trails-mac/): macOS has no mouse trails setting. Here is how to add cursor effects such as a snow trail or sparkles, how to remove a trail, and how to find a lost pointer.
 - [Are Snow and Christmas Apps for Mac Safe? What to Check Before You Install One](https://getwonderfall.com/blog/mac-snow-apps-safe/): Are snow and Christmas apps for Mac safe? What macOS checks before one opens, which permissions to question, and how to remove an app you don’t trust.
@@ -71,6 +72,7 @@
 ## Українською
 - [Ефекти, відгуки та відповіді на питання](https://getwonderfall.com/uk/)
 - [Посібники](https://getwonderfall.com/uk/blog/)
+- [День закоханих на робочому столі Mac: серця, що падають, і гірлянда із сердечок](https://getwonderfall.com/uk/blog/valentines-mac-desktop/): Шпалери на робочий стіл до Дня закоханих можна оживити: рожева гірлянда із сердечок уздовж рядка меню і ваші власні серця, що падають поверх шпалер.
 - [Wonderfall 1.6.3: ефекти курсора, сніговик у светрі й рукавицях і сніг, що тане](https://getwonderfall.com/uk/blog/wonderfall-1-6-3-cursor-effects/): У Wonderfall 1.6.3 за курсором на Mac тягнеться сніговий слід, конфеті чи сердечка, сніговик вдягає светр і рукавиці, а сніг може поволі танути.
 - [Слід курсора на Mac: як додати за вказівником сніг, блискітки чи конфеті](https://getwonderfall.com/uk/blog/mouse-trails-mac/): У macOS немає сліду за курсором. Показую, як додати сніговий слід, блискітки чи конфеті, як його прибрати і що робити, якщо губите вказівник на екрані.
 - [Чи безпечні застосунки зі снігом для Mac? Що перевірити, перш ніж ставити](https://getwonderfall.com/uk/blog/mac-snow-apps-safe/): Як перевірити застосунок зі снігом для Mac до встановлення: що робить сама macOS, які дозволи мають насторожити і як видалити те, чому не довіряєте.
